@@ -1,8 +1,8 @@
 # The First $1,000 Playbook
 
-[![make.fun competition](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg?utm_source=github&utm_medium=readme&utm_campaign=first-1000-playbook&ref=7z4nfrpv)](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=first-1000-playbook&ref=7z4nfrpv)
-[![make.fun rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/zenganteng0987/first-1000-playbook/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=first-1000-playbook&ref=7z4nfrpv)](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=first-1000-playbook&ref=7z4nfrpv)
-[![make.fun reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=first-1000-playbook&ref=7z4nfrpv)](https://make.fun/c/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=first-1000-playbook&ref=7z4nfrpv)
+[![make.fun · u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/zenganteng0987/first-1000-playbook/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519/zenganteng0987/first-1000-playbook/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519)
 
 A program that writes one short plan (at most 900 characters) for making the
 first $1,000 in seven days with an AI agent: a 48-hour booking rescue sold to
